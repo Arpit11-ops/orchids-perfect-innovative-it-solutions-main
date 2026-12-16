@@ -105,7 +105,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-slate-400 text-xs">
-            &copy; {new Date().getFullYear()} Perfect Innovative Computers Pvt. Ltd. All rights reserved.
+            &copy; {new Date().getFullYear()} Perfect Innovative Computers Pvt. Ltd. All rights reserved.<span style={{ opacity: 0.7 }}> · <a href="https://www.aruptechnologies.com/" style={{ color: "inherit", textDecoration: "none" }}>Designed &amp; developed by Arup Technologies</a></span>
           </p>
           <motion.button
             onClick={scrollTop}
